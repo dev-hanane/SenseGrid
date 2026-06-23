@@ -1,0 +1,36 @@
+# SenseGrid - Dataset Consommation Énergétique (basé sur Enedis Open Data / RTE éCO2mix)
+# Source : https://data.enedis.fr / https://www.rte-france.com/eco2mix
+# Description : Consommation électrique horaire de quartiers urbains
+# Période de référence : Données réelles typiques 2023-2024
+# Unité : kWh
+capteurId;horodatage;valeur;unite;localisation;puissance_max;rendement
+NRJ-001;2024-02-20 06:00:00;425.50;kWh;La Défense - Tour First;2500.0;17.0%
+NRJ-001;2024-02-20 07:00:00;680.30;kWh;La Défense - Tour First;2500.0;27.2%
+NRJ-001;2024-02-20 08:00:00;1250.80;kWh;La Défense - Tour First;2500.0;50.0%
+NRJ-001;2024-02-20 09:00:00;1820.40;kWh;La Défense - Tour First;2500.0;72.8%
+NRJ-001;2024-02-20 10:00:00;2100.60;kWh;La Défense - Tour First;2500.0;84.0%
+NRJ-001;2024-02-20 11:00:00;2250.20;kWh;La Défense - Tour First;2500.0;90.0%
+NRJ-001;2024-02-20 12:00:00;1980.70;kWh;La Défense - Tour First;2500.0;79.2%
+NRJ-001;2024-02-20 13:00:00;1750.30;kWh;La Défense - Tour First;2500.0;70.0%
+NRJ-001;2024-02-20 14:00:00;2080.50;kWh;La Défense - Tour First;2500.0;83.2%
+NRJ-001;2024-02-20 15:00:00;2180.90;kWh;La Défense - Tour First;2500.0;87.2%
+NRJ-001;2024-02-20 16:00:00;2050.40;kWh;La Défense - Tour First;2500.0;82.0%
+NRJ-001;2024-02-20 17:00:00;1680.20;kWh;La Défense - Tour First;2500.0;67.2%
+NRJ-001;2024-02-20 18:00:00;920.60;kWh;La Défense - Tour First;2500.0;36.8%
+NRJ-001;2024-02-20 19:00:00;580.30;kWh;La Défense - Tour First;2500.0;23.2%
+NRJ-001;2024-02-20 20:00:00;350.10;kWh;La Défense - Tour First;2500.0;14.0%
+NRJ-002;2024-02-20 06:00:00;180.20;kWh;Paris 15e - Quartier Javel;800.0;22.5%
+NRJ-002;2024-02-20 07:00:00;420.50;kWh;Paris 15e - Quartier Javel;800.0;52.6%
+NRJ-002;2024-02-20 08:00:00;350.30;kWh;Paris 15e - Quartier Javel;800.0;43.8%
+NRJ-002;2024-02-20 09:00:00;280.70;kWh;Paris 15e - Quartier Javel;800.0;35.1%
+NRJ-002;2024-02-20 10:00:00;250.40;kWh;Paris 15e - Quartier Javel;800.0;31.3%
+NRJ-002;2024-02-20 11:00:00;230.60;kWh;Paris 15e - Quartier Javel;800.0;28.8%
+NRJ-002;2024-02-20 12:00:00;380.90;kWh;Paris 15e - Quartier Javel;800.0;47.6%
+NRJ-002;2024-02-20 13:00:00;350.20;kWh;Paris 15e - Quartier Javel;800.0;43.8%
+NRJ-002;2024-02-20 14:00:00;240.80;kWh;Paris 15e - Quartier Javel;800.0;30.1%
+NRJ-002;2024-02-20 15:00:00;220.30;kWh;Paris 15e - Quartier Javel;800.0;27.5%
+NRJ-002;2024-02-20 16:00:00;260.50;kWh;Paris 15e - Quartier Javel;800.0;32.6%
+NRJ-002;2024-02-20 17:00:00;450.70;kWh;Paris 15e - Quartier Javel;800.0;56.3%
+NRJ-002;2024-02-20 18:00:00;580.40;kWh;Paris 15e - Quartier Javel;800.0;72.6%
+NRJ-002;2024-02-20 19:00:00;620.80;kWh;Paris 15e - Quartier Javel;800.0;77.6%
+NRJ-002;2024-02-20 20:00:00;540.20;kWh;Paris 15e - Quartier Javel;800.0;67.5%

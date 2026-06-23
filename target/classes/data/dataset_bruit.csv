@@ -1,0 +1,51 @@
+# SenseGrid - Dataset Bruit Urbain (basé sur BruitParif / Noise-Planet / tRacket)
+# Source : https://www.bruitparif.fr / https://noise-planet.org / Kaggle tRacket
+# Description : Mesures sonores horaires en milieu urbain parisien
+# Période de référence : Données réelles typiques 2023-2024
+# Unité : dB (décibels pondérés A - dBA)
+capteurId;horodatage;valeur;unite;localisation;seuil_alerte;niveau
+BRT-001;2024-04-08 06:00:00;52.3;dB;Paris 10e - Gare du Nord;70.0;Calme
+BRT-001;2024-04-08 07:00:00;61.8;dB;Paris 10e - Gare du Nord;70.0;Modéré
+BRT-001;2024-04-08 08:00:00;72.4;dB;Paris 10e - Gare du Nord;70.0;Bruyant
+BRT-001;2024-04-08 09:00:00;74.1;dB;Paris 10e - Gare du Nord;70.0;Bruyant
+BRT-001;2024-04-08 10:00:00;68.9;dB;Paris 10e - Gare du Nord;70.0;Modéré
+BRT-001;2024-04-08 11:00:00;66.2;dB;Paris 10e - Gare du Nord;70.0;Modéré
+BRT-001;2024-04-08 12:00:00;70.5;dB;Paris 10e - Gare du Nord;70.0;Bruyant
+BRT-001;2024-04-08 13:00:00;69.8;dB;Paris 10e - Gare du Nord;70.0;Modéré
+BRT-001;2024-04-08 14:00:00;65.3;dB;Paris 10e - Gare du Nord;70.0;Modéré
+BRT-001;2024-04-08 15:00:00;67.1;dB;Paris 10e - Gare du Nord;70.0;Modéré
+BRT-001;2024-04-08 16:00:00;71.8;dB;Paris 10e - Gare du Nord;70.0;Bruyant
+BRT-001;2024-04-08 17:00:00;76.2;dB;Paris 10e - Gare du Nord;70.0;Bruyant
+BRT-001;2024-04-08 18:00:00;78.5;dB;Paris 10e - Gare du Nord;70.0;Bruyant
+BRT-001;2024-04-08 19:00:00;73.4;dB;Paris 10e - Gare du Nord;70.0;Bruyant
+BRT-001;2024-04-08 20:00:00;64.7;dB;Paris 10e - Gare du Nord;70.0;Modéré
+BRT-002;2024-04-08 06:00:00;38.5;dB;Paris 6e - Jardin du Luxembourg;55.0;Très calme
+BRT-002;2024-04-08 07:00:00;42.1;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-002;2024-04-08 08:00:00;48.7;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-002;2024-04-08 09:00:00;51.3;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-002;2024-04-08 10:00:00;53.8;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-002;2024-04-08 11:00:00;55.2;dB;Paris 6e - Jardin du Luxembourg;55.0;Modéré
+BRT-002;2024-04-08 12:00:00;57.6;dB;Paris 6e - Jardin du Luxembourg;55.0;Modéré
+BRT-002;2024-04-08 13:00:00;56.1;dB;Paris 6e - Jardin du Luxembourg;55.0;Modéré
+BRT-002;2024-04-08 14:00:00;54.9;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-002;2024-04-08 15:00:00;56.8;dB;Paris 6e - Jardin du Luxembourg;55.0;Modéré
+BRT-002;2024-04-08 16:00:00;58.3;dB;Paris 6e - Jardin du Luxembourg;55.0;Modéré
+BRT-002;2024-04-08 17:00:00;55.7;dB;Paris 6e - Jardin du Luxembourg;55.0;Modéré
+BRT-002;2024-04-08 18:00:00;52.4;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-002;2024-04-08 19:00:00;46.9;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-002;2024-04-08 20:00:00;41.2;dB;Paris 6e - Jardin du Luxembourg;55.0;Calme
+BRT-003;2024-04-08 06:00:00;55.8;dB;Paris 10e - Boulevard de Magenta;75.0;Modéré
+BRT-003;2024-04-08 07:00:00;65.3;dB;Paris 10e - Boulevard de Magenta;75.0;Modéré
+BRT-003;2024-04-08 08:00:00;74.8;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 09:00:00;76.2;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 10:00:00;71.5;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 11:00:00;68.9;dB;Paris 10e - Boulevard de Magenta;75.0;Modéré
+BRT-003;2024-04-08 12:00:00;72.3;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 13:00:00;70.1;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 14:00:00;67.4;dB;Paris 10e - Boulevard de Magenta;75.0;Modéré
+BRT-003;2024-04-08 15:00:00;69.8;dB;Paris 10e - Boulevard de Magenta;75.0;Modéré
+BRT-003;2024-04-08 16:00:00;73.6;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 17:00:00;79.4;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 18:00:00;81.2;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 19:00:00;75.8;dB;Paris 10e - Boulevard de Magenta;75.0;Bruyant
+BRT-003;2024-04-08 20:00:00;66.5;dB;Paris 10e - Boulevard de Magenta;75.0;Modéré

@@ -1,0 +1,12 @@
+com\sensegrid\app\MainApp.class
+com\sensegrid\models\SensorData.class
+com\sensegrid\models\MeasurementData.class
+com\sensegrid\services\SensorMeasurementScheduler.class
+com\sensegrid\database\DatabaseManager.class
+com\sensegrid\controllers\DashboardController$2.class
+com\sensegrid\utils\DatabaseFixer.class
+com\sensegrid\controllers\DashboardController$1.class
+com\sensegrid\services\CSVImporter.class
+com\sensegrid\models\SensorSummary.class
+com\sensegrid\controllers\DashboardController.class
+com\sensegrid\utils\DateFormatUtils.class

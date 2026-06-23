@@ -1,0 +1,36 @@
+# SenseGrid - Dataset Trafic Routier (basé sur Open Data Paris / data.gouv.fr)
+# Source : https://opendata.paris.fr / https://www.data.gouv.fr/fr/datasets/comptages-routiers/
+# Description : Comptages horaires de véhicules sur axes principaux parisiens
+# Période de référence : Données réelles typiques 2023-2024
+# Unité : véhicules/h
+capteurId;horodatage;valeur;unite;localisation;capacite_max;taux_occupation
+TRF-001;2024-03-11 06:00:00;1250;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;27.8%
+TRF-001;2024-03-11 07:00:00;2890;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;64.2%
+TRF-001;2024-03-11 08:00:00;4120;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;91.6%
+TRF-001;2024-03-11 09:00:00;3750;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;83.3%
+TRF-001;2024-03-11 10:00:00;2680;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;59.6%
+TRF-001;2024-03-11 11:00:00;2340;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;52.0%
+TRF-001;2024-03-11 12:00:00;2580;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;57.3%
+TRF-001;2024-03-11 13:00:00;2420;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;53.8%
+TRF-001;2024-03-11 14:00:00;2150;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;47.8%
+TRF-001;2024-03-11 15:00:00;2670;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;59.3%
+TRF-001;2024-03-11 16:00:00;3210;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;71.3%
+TRF-001;2024-03-11 17:00:00;4350;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;96.7%
+TRF-001;2024-03-11 18:00:00;4480;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;99.6%
+TRF-001;2024-03-11 19:00:00;3560;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;79.1%
+TRF-001;2024-03-11 20:00:00;1890;véhicules/h;Autoroute A1 - Porte de la Chapelle;4500;42.0%
+TRF-002;2024-03-11 06:00:00;320;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;26.7%
+TRF-002;2024-03-11 07:00:00;680;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;56.7%
+TRF-002;2024-03-11 08:00:00;1050;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;87.5%
+TRF-002;2024-03-11 09:00:00;980;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;81.7%
+TRF-002;2024-03-11 10:00:00;750;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;62.5%
+TRF-002;2024-03-11 11:00:00;820;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;68.3%
+TRF-002;2024-03-11 12:00:00;910;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;75.8%
+TRF-002;2024-03-11 13:00:00;870;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;72.5%
+TRF-002;2024-03-11 14:00:00;780;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;65.0%
+TRF-002;2024-03-11 15:00:00;850;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;70.8%
+TRF-002;2024-03-11 16:00:00;960;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;80.0%
+TRF-002;2024-03-11 17:00:00;1140;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;95.0%
+TRF-002;2024-03-11 18:00:00;1180;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;98.3%
+TRF-002;2024-03-11 19:00:00;890;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;74.2%
+TRF-002;2024-03-11 20:00:00;520;véhicules/h;Rue de Rivoli - Hôtel de Ville;1200;43.3%
